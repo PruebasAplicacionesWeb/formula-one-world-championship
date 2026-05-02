@@ -1,0 +1,29 @@
+{
+  "app": {
+    "brand": "Formula One World Championship",
+    "title": "Pilotos de F1",
+    "subtitle": "Explora los pilotos de Formula One de la sesión y reunión seleccionadas.",
+    "language": "Idioma"
+  },
+  "driver": {
+    "broadcastName": "Nombre de transmisión",
+    "countryCode": "Código de país",
+    "firstName": "Nombre",
+    "lastName": "Apellido",
+    "driverNumber": "Número de piloto",
+    "teamColour": "Color del equipo",
+    "teamName": "Nombre del equipo",
+    "nameAcronym": "Acrónimo",
+    "viewOnFormulaOne": "Ver en FormulaOne",
+    "imageAlt": "Foto del piloto de Formula One"
+  },
+  "footer": {
+    "copyright": "Copyright © 2025 Formula One World Championship, Ltd. Todos los derechos reservados.",
+    "developedBy": "Desarrollado por "
+  },
+  "states": {
+    "loading": "Cargando pilotos...",
+    "error": "No se pudieron cargar los pilotos. Inténtalo nuevamente más tarde.",
+    "empty": "No se encontraron pilotos."
+  }
+}

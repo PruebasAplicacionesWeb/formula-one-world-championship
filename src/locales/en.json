@@ -1,0 +1,29 @@
+{
+  "app": {
+    "brand": "Formula One World Championship",
+    "title": "F1 Drivers",
+    "subtitle": "Explore Formula One drivers from the selected session and meeting.",
+    "language": "Language"
+  },
+  "driver": {
+    "broadcastName": "Broadcast Name",
+    "countryCode": "Country Code",
+    "firstName": "First Name",
+    "lastName": "Last Name",
+    "driverNumber": "Driver Number",
+    "teamColour": "Team Colour",
+    "teamName": "Team Name",
+    "nameAcronym": "Name Acronym",
+    "viewOnFormulaOne": "View on FormulaOne",
+    "imageAlt": "Formula One driver photo"
+  },
+  "footer": {
+    "copyright": "Copyright © 2025 Formula One World Championship, Ltd. All rights reserved.",
+    "developedBy": "Developed by "
+  },
+  "states": {
+    "loading": "Loading drivers...",
+    "error": "Unable to load drivers. Please try again later.",
+    "empty": "No drivers found."
+  }
+}
